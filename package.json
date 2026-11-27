@@ -1,0 +1,14 @@
+{
+  "name": "egn-iem",
+  "version": "1.0.0",
+  "description": "Personal in-ear monitor mixer for the Allen & Heath Qu-24: 10 independent mono mixes from 7 buses.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server/index.js",
+    "sim": "node server/sim.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": { "ws": "^8.18.0" }
+}
